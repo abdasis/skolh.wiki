@@ -1,3 +1,5 @@
+# Panduan Membuat UI Components
+
 Dokumen ini adalah panduan untuk semua kontributor saat membangun komponen UI — card, stats card, dan dialog. Ikuti pola ini supaya tampilan konsisten di seluruh aplikasi.
 
 ---
